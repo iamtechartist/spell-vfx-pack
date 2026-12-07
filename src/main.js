@@ -210,7 +210,7 @@ const spells = ORDER.map((id) => SPELL_MAKERS[id](S));
 loader.progress(0.74);
 let cur = spells[Math.max(0, ORDER.indexOf(q.get('spell')))] || spells[0];
 let T = 0;
-const RUN = { speed: 1, playing: true, all: false };
+const RUN = { speed: 1, playing: true, all: true };              // all: the spells play in turn (on when the page opens)
 const VIEW = { fade: 1, live: true };          // live: the simulation is at the clock's own time
 let exposure = 1;
 

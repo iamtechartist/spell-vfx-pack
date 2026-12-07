@@ -55,7 +55,7 @@ Controls:
 
 - `1` to `8`, or the menu: pick a spell. Up and down arrows step through the list.
 - Space: pause. Left and right arrows, or the time bar: move through the spell.
-- `¼×`: quarter speed. Play all: run the eight in turn. `M`: sound.
+- `¼×`: quarter speed. Play all: run the eight in turn (on when the page opens; turn it off to loop one spell). `M`: sound.
 
 `node tools/sound.mjs ice out.wav` renders one spell's sound track to a WAV file under Node and prints its cues.
 
